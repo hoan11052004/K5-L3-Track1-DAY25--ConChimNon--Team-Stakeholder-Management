@@ -9,8 +9,9 @@
 
 | STT | Họ và tên | MSSV | Vai trò | Phân công |
 | ---: | --- | --- | --- | --- |
-| 1 | [điền] | [điền] | Trưởng nhóm | [điền] |
-| 2 | Nguyễn Công Hoàn | 2A202603972 | Phụ trách CP1 | Lập ma trận stakeholder và chiến lược cho đề xuất thử tại một quầy trong hai tuần. |
+| 1 | Nguyễn Công Hoàn | 2A202603972 | Trưởng nhóm, phụ trách CP1 | Lập ma trận stakeholder và chiến lược cho đề xuất thử tại một quầy trong hai tuần. |
+| 2 | Nguyễn Quang Thành | 2A2022604085 | PM, phụ trách CP3 | Thiết kế AI team: kiến trúc, sơ đồ vai trò và thứ tự bổ sung ba vị trí. |
+| 3 | Nguyễn Việt Hưng | [điền] | Kỹ sư dữ liệu/AI | [điền] |
 
 ## Sử dụng AI
 
