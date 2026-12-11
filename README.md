@@ -19,11 +19,11 @@
 
 | Thông tin | Nhóm điền |
 | --- | --- |
-| Tên nhóm | [điền] |
-| Dự án và việc AI hỗ trợ | [điền một câu] |
-| Người dùng trực tiếp và người có quyền quyết định | [điền] |
-| Giai đoạn hiện tại | [ý tưởng, thử nghiệm, đang dùng hoặc giai đoạn phù hợp] |
-| Vấn đề cần xử lý tiếp | [điền một quyết định, trở ngại hoặc khoảng trống đã quan sát] |
+| Tên nhóm | ConChimNon |
+| Dự án và việc AI hỗ trợ | AI dự báo số suất trưa hôm sau từ số suất đã bán, thực đơn và lịch học của trường. |
+| Người dùng trực tiếp và người có quyền quyết định | Bếp trưởng xem dự báo và chốt lượng nấu. Nhóm dự kiến xin quản lý căng tin duyệt thử. |
+| Giai đoạn hiện tại | Ý tưởng. Nhóm cần xác minh quyền xuất dữ liệu bán hàng và cách quầy ghi nhận món hết sớm. |
+| Vấn đề cần xử lý tiếp | Xin quản lý căng tin duyệt thử tại một quầy trong hai tuần. Theo dõi số suất dư và lượt khách còn hỏi mua sau khi hết món. |
 | Thành viên và đóng góp | [Thông tin nhóm](TEAM.md) |
 
 Ghi số liệu đã đo kèm nguồn hoặc bối cảnh đo. Với điều chưa biết, ghi giả định và cách xác minh. Mở [hướng dẫn thực hành](docs/huong-dan-thuc-hanh.md) để làm từng bước và dùng [bài mẫu xuyên suốt](docs/vi-du-xuyen-suot.md) khi cần xem một đầu ra đã điền.

@@ -1,16 +1,16 @@
 # Thông tin nhóm
 
-- Tên nhóm [điền]
-- Trưởng nhóm và tài khoản GitHub [điền]
-- Tên dự án, mô tả ngắn và giai đoạn hiện tại [điền]
-- Link repo chung của nhóm [điền]
+- Tên nhóm ConChimNon
+- Tài khoản GitHub của trưởng nhóm : https://github.com/hoan11052004
+- Dự án “AI dự báo suất ăn cho căng tin trường” đang ở giai đoạn ý tưởng. Bếp trưởng dùng dự báo để chốt lượng nấu cho bữa trưa hôm sau.
+- Link repo chung của nhóm: https://github.com/hoan11052004/K5-L3-Track1-DAY25--ConChimNon--Team-Stakeholder-Management.git
 
 ## Thành viên
 
 | STT | Họ và tên | MSSV | Vai trò | Phân công |
 | ---: | --- | --- | --- | --- |
 | 1 | [điền] | [điền] | Trưởng nhóm | [điền] |
-| 2 | [điền] | [điền] | [điền] | [điền] |
+| 2 | Nguyễn Công Hoàn | 2A202603972 | Phụ trách CP1 | Lập ma trận stakeholder và chiến lược cho đề xuất thử tại một quầy trong hai tuần. |
 
 ## Sử dụng AI
 
@@ -18,14 +18,14 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 
 | Công cụ | Dùng vào việc gì | Nhóm đã kiểm tra thế nào |
 | --- | --- | --- |
-| [điền] | [điền] | [điền] |
+| ChatGPT| Soạn và lên kế hoạch CP1 theo rubric. | Nhóm xác minh quyền quyết định, thái độ và cách ghi số bán với các vai trò trong bảng. |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
 Mỗi thành viên thêm một mục theo mẫu sau.
 
-### HoVaTenKhongDau-MSSV
+### NguyenCongHoan-2A202603972
 
-- Công việc đã làm và phần bài phụ trách [điền]
-- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit [điền]
-- Điều đã học hoặc cách áp dụng vào dự án [điền]
+- Phần phụ trách: CP1, xác định các bên liên quan và đề xuất cách làm việc với từng bên trong đợt thử.
+- Bằng chứng: [Ma trận và chiến lược CP1](report/team/01-stakeholder.md), gồm đề xuất xin quản lý căng tin duyệt thử và cách cùng trưởng ca ghi nhận khách còn hỏi mua sau khi hết món.
+- Cách áp dụng vào dự án: đề xuất trưởng ca ghi cả số suất dư và lượt khách còn hỏi mua sau khi hết món. Hai số này giúp quản lý và bếp trưởng nhận ra trường hợp ít suất dư vì đã nấu quá ít.
