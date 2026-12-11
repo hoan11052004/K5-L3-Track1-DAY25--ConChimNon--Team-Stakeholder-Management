@@ -9,10 +9,10 @@
 
 ## Pitch của nhóm · tối đa nửa trang
 
-- **Kết luận / đề xuất:** Đề xuất thử dự báo số suất trưa tại **một quầy trong hai tuần**. AI chỉ gợi ý, **bếp trưởng vẫn chốt lượng nấu**, và nhóm tạm dừng ngay khi tình trạng hết món sớm tăng lên.
-- **Lý do:** (1) Hiện bếp ước lượng theo kinh nghiệm và không ghi lại căn cứ, nên chưa ai biết suất dư hay hết món đến từ đâu. (2) Chỉ thử một quầy, bếp trưởng giữ quyền chốt nên rủi ro nhỏ và quay lại cách cũ được ngay hôm sau. (3) Nhóm đo cùng lúc suất dư và lượt khách còn hỏi mua sau khi hết món, nên "ít dư vì nấu thiếu" sẽ hiện ra trên số liệu.
-- **Bằng chứng (kế hoạch đo, chưa có số):** Dự báo học từ tệp bán hàng gồm ngày, món, số suất bán (xin quản trị hệ thống bán hàng xuất), thực đơn và lịch học. Một tuần trước đợt thử, trưởng ca ghi phiếu theo cách nấu hiện tại để lấy **số nền**: số suất nấu, số bán, suất dư, giờ hết món, lượt khách còn hỏi mua. Trong hai tuần thử, phiếu ghi thêm số AI gợi ý và số bếp trưởng chốt. Cuối mỗi tuần, nhóm so với số nền ba chỉ số: suất dư trung bình mỗi ngày, số ngày hết món trước cuối ca, lượt khách còn hỏi mua sau khi hết món.
-- **Việc cần quyết định:** Xin **quản lý căng tin** quyết định **trước tuần ghi số nền**: (a) duyệt quầy thử và hai tuần thử; (b) cho trưởng ca ghi phiếu cuối mỗi ca trưa; (c) đồng ý để nhóm gửi yêu cầu xuất tệp bán hàng tối thiểu tới quản trị hệ thống.
+- **Đề xuất.** Thử dự báo suất trưa tại một quầy trong hai tuần. Bếp trưởng vẫn chốt số suất nấu.
+- **Lý do.** Thử ở một quầy giúp quay về cách cũ nhanh. Đo cả suất dư và tình trạng hết món để phát hiện trường hợp ít dư do nấu thiếu.
+- **Kế hoạch đo.** Dùng số bán, thực đơn và lịch học. So mỗi tuần thử với tuần số nền theo ba chỉ số gồm suất dư mỗi ngày, số ngày hết món sớm và lượt khách hỏi mua sau khi hết món. Tắt gợi ý nếu lượt hỏi mua vượt mức trung bình tuần số nền trong hai ngày liên tiếp.
+- **Quyết định cần có.** Xin quản lý duyệt quầy và thời gian thử, bố trí trưởng ca ghi phiếu và đồng ý gửi yêu cầu xuất dữ liệu trước tuần lấy số nền.
 
 **Phản biện có khả năng gặp:** "Nếu AI gợi ý thấp, quầy hết món và sinh viên phàn nàn thì ai chịu? Tôi không muốn đổi suất dư lấy lời phàn nàn."
 
@@ -39,4 +39,4 @@ Vai trò trong team: **Trưởng nhóm**, **PM** (phụ trách đợt thử và 
 - **Trưởng ca là C, không phải R:** trưởng ca ghi phiếu theo phân công của quản lý căng tin, còn việc thu và đối chiếu phiếu là việc của team (PM).
 - **Dòng cuối:** PM chuẩn bị hồ sơ kết quả, còn quản lý căng tin là A vì đây là quyết định thuộc quyền của họ. Nhóm cần **quản lý căng tin xác nhận** phân vai này trong buổi xin duyệt thử. Quyền duyệt xuất dữ liệu thuộc quản trị hệ thống bán hàng nên nhóm chỉ ghi họ là C ở dòng chuẩn bị dữ liệu.
 
-Pitch cá nhân 3 câu cho stakeholder khác được làm trong buổi: [phiếu nháp](../working/02-pitch-ca-nhan.md).
+[Phiếu nháp pitch cá nhân](../working/02-pitch-ca-nhan.md).

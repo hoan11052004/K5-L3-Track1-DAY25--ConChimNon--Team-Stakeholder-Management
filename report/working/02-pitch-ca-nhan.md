@@ -4,4 +4,4 @@ Trong 5 phút, mỗi thành viên viết pitch **3 câu** cho một stakeholder 
 
 | Thành viên | Stakeholder khác | Pitch 3 câu |
 | --- | --- | --- |
-| [điền] | [điền] | [điền] |
+| Nguyễn Xuân Hùng | Bếp trưởng | Đề xuất bếp trưởng dùng thử gợi ý số suất tại một quầy trong hai tuần và vẫn tự chốt lượng nấu. Nếu phải điều chỉnh vì thực đơn hoặc sự kiện, xin bếp ghi một dòng lý do để nhóm đối chiếu với suất dư và lượt khách còn hỏi mua. Trước tuần lấy số nền, xin bếp trưởng xác nhận giờ nhận gợi ý và cách ghi lý do điều chỉnh. |

@@ -15,7 +15,7 @@ Dự án ở giai đoạn ý tưởng. Quyền hạn, thái độ và tác độ
 
 | Người / vai trò | Nhóm · thái độ | Được / mất | Mối lo | Hành động tiếp theo | Khi nào |
 | --- | --- | --- | --- | --- | --- |
-| Quản lý căng tin | Quản lý chặt · ủng hộ (Champion 1) | Bớt suất dư / tốn công tổ chức | Nấu quá ít cũng làm suất dư giảm | Xin duyệt một quầy và thống nhất ghi cả suất dư lẫn lượt khách còn hỏi mua. | Trước tuần thử |
+| Quản lý căng tin | Quản lý chặt · ủng hộ (Champion 1) | Bớt suất dư / tốn công tổ chức | Nấu quá ít cũng làm suất dư giảm | Xin duyệt một quầy và thống nhất ghi cả suất dư lẫn lượt khách còn hỏi mua. | Trước tuần ghi số nền |
 | Trưởng ca bán hàng | Quản lý chặt · ủng hộ (Champion 2) | Dễ chuẩn bị quầy / thêm việc ghi | Hết món sớm bị hiểu là ít người mua | Cùng lập phiếu ghi số bán, giờ hết món và lượt khách còn hỏi mua. | Trước ca đầu |
 | Bếp trưởng | Quản lý chặt · thận trọng 1 | Có căn cứ nấu / chịu áp lực nếu thiếu | Dự báo bỏ sót sự kiện ở trường | Ghi lý do khi sửa lượng nấu trước bữa, đối chiếu với số bán sau bữa. | Mỗi bữa trưa |
 | Quản trị hệ thống bán hàng | Giữ hài lòng · thận trọng 2 | Có mẫu xuất chung / thêm việc hỗ trợ | Xuất thừa chi tiết hóa đơn | Xin duyệt tệp mẫu chỉ gồm ngày, món và số suất bán. | Trước khi lấy dữ liệu |
