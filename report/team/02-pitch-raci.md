@@ -10,8 +10,8 @@
 ## Pitch của nhóm · tối đa nửa trang
 
 - **Đề xuất.** Thử dự báo suất trưa tại một quầy trong hai tuần. Bếp trưởng vẫn chốt số suất nấu.
-- **Lý do.** Thử ở một quầy giúp quay về cách cũ nhanh. Đo cả suất dư và tình trạng hết món để phát hiện trường hợp ít dư do nấu thiếu.
-- **Kế hoạch đo.** Dùng số bán, thực đơn và lịch học. So mỗi tuần thử với tuần số nền theo ba chỉ số gồm suất dư mỗi ngày, số ngày hết món sớm và lượt khách hỏi mua sau khi hết món. Tắt gợi ý nếu lượt hỏi mua vượt mức trung bình tuần số nền trong hai ngày liên tiếp.
+- **Lý do.** Hiện bếp ước lượng theo kinh nghiệm và không ghi lại căn cứ, nên chưa rõ suất dư hay hết món đến từ đâu. Thử ở một quầy giúp quay về cách cũ nhanh. Đo cả suất dư và tình trạng hết món để phát hiện trường hợp ít dư do nấu thiếu.
+- **Kế hoạch đo.** Dự báo dùng số bán, thực đơn và lịch học. Tuần số nền là một tuần trước đợt thử, bếp nấu theo cách hiện tại; số liệu lấy từ phiếu cuối ca do trưởng ca ghi và tệp bán hàng. So mỗi tuần thử với tuần số nền theo ba chỉ số gồm suất dư mỗi ngày, số ngày hết món sớm và lượt khách hỏi mua sau khi hết món. Tắt gợi ý nếu lượt hỏi mua vượt mức trung bình tuần số nền trong hai ngày liên tiếp.
 - **Quyết định cần có.** Xin quản lý duyệt quầy và thời gian thử, bố trí trưởng ca ghi phiếu và đồng ý gửi yêu cầu xuất dữ liệu trước tuần lấy số nền.
 
 **Phản biện có khả năng gặp:** "Nếu AI gợi ý thấp, quầy hết món và sinh viên phàn nàn thì ai chịu? Tôi không muốn đổi suất dư lấy lời phàn nàn."
@@ -27,7 +27,7 @@ Vai trò trong team: **Trưởng nhóm**, **PM** (phụ trách đợt thử và 
 | Công việc / quyết định | R | A | C | I |
 | --- | --- | --- | --- | --- |
 | Chốt đề xuất thử: quầy, thời gian, ba chỉ số đo và ngưỡng dừng | PM | Trưởng nhóm | Quản lý căng tin, bếp trưởng | Trưởng ca |
-| Lập mẫu tệp xuất tối thiểu (ngày, món, số suất), làm sạch dữ liệu và dựng dự báo | Kỹ sư dữ liệu/AI | Trưởng nhóm | Quản trị hệ thống bán hàng | Quản lý căng tin |
+| Xin tệp bán hàng theo mẫu tối thiểu (ngày, món, số suất), làm sạch dữ liệu và dựng dự báo | PM, Kỹ sư dữ liệu/AI | Trưởng nhóm | Quản trị hệ thống bán hàng | Quản lý căng tin |
 | Gửi gợi ý hằng ngày trước giờ chốt nấu và thu phiếu đối chiếu cuối ca | Kỹ sư dữ liệu/AI, PM | Trưởng nhóm | Bếp trưởng, trưởng ca | Quản lý căng tin |
 | Tổng hợp kết quả tuần so với số nền và gửi báo cáo | PM | Trưởng nhóm | Bếp trưởng | Quản lý căng tin, trưởng ca |
 | Tạm dừng hệ thống khi chạm ngưỡng dừng hoặc dữ liệu đầu vào lỗi/thiếu | Kỹ sư dữ liệu/AI | Trưởng nhóm | Bếp trưởng | Quản lý căng tin, trưởng ca |
