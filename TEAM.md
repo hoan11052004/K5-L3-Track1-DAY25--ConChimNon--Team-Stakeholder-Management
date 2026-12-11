@@ -21,7 +21,7 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 | Công cụ | Dùng vào việc gì | Nhóm đã kiểm tra thế nào |
 | --- | --- | --- |
 | ChatGPT| Soạn và lên kế hoạch CP1 theo rubric. | Nhóm xác minh quyền quyết định, thái độ và cách ghi số bán với các vai trò trong bảng. |
-| ChatGPT | Hỗ trợ soạn CP4 và đối chiếu với rubric. | Đối chiếu hiện trạng, chỉ số và vai trò với CP1–CP3. Báo cáo ghi rõ nguồn của mức sơ bộ và tình trạng điểm cá nhân. |
+| ChatGPT | Hỗ trợ soạn CP4 và đối chiếu với rubric. | Đối chiếu hiện trạng, chỉ số và vai trò với CP1–CP3. Nhóm xác nhận điểm từng người. Điểm trung bình và khoảng thấp–cao khớp với phiếu điểm cá nhân. |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
